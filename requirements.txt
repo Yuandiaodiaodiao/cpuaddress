@@ -1,0 +1,5 @@
+coincurve==19.0.1
+eth-hash[pysha3]==0.7.0
+# Optional accelerators for RNG (choose one if desired)
+pycryptodome==3.20.0
+cryptography==43.0.0
